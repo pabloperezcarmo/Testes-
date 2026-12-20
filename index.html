@@ -84,8 +84,7 @@
       ]);
 
       const entry = resSpec.flavor_text_entries.find(e => e.language.name === 'en');
-      const descricao = entry ? entry.flavor_text.replace(/[
-]/g, ' ') : 'Sem descrição disponível.';
+      const descricao = entry ? entry.flavor_text.replace(/\s+/g, ' ') : 'Sem descrição disponível.';
       
       const dados = {
         id: resPoke.id,
